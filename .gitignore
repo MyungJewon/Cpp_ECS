@@ -67,3 +67,16 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# macOS 시스템 파일 — Mac에서 자동 생성되는 파일, 프로젝트와 무관
+.DS_Store
+
+# VSCode 설정 — 개인 에디터 설정은 저장소에 포함하지 않음
+.vscode/
+
+# CLion 설정 — JetBrains IDE 설정
+.idea/
+cmake-build-*/
+
+# Claude Code 설정 — AI 도구 설정은 저장소에 포함하지 않음
+.claude/
